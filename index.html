@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Quién es quién? - Stranger Things</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎲 ¿Quién es quién?</h1>
+  <p>Stranger Things</p>
+</header>
+
+<section class="controls">
+  <button onclick="startGame()">🎭 Personaje secreto</button>
+  <button onclick="changeTurn()">🔄 Cambiar turno</button>
+  <p id="turn">Turno: Jugador 1</p>
+  <p id="secret"></p>
+</section>
+
+<main class="grid" id="grid"></main>
+
+<script src="script.js"></script>
+</body>
+</html>
